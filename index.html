@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="css/style.css">
+
+  <title>Frontend Mentor | Calculator app</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution {
+      color: #fff;
+      font-size: 11px;
+      text-align: center;
+    }
+
+    .attribution a {
+      color: hsl(228, 45%, 44%);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="calc">
+      <strong>calc</strong>
+      <div class="selector-coin">
+        <span>THEME</span>
+        <div class="selector-box">
+          <div class="indice">
+            <span>1</span>
+            <span>2</span>
+            <span>3</span>
+          </div>
+          <div class="slide-box" id="slide-box">
+            <span id="bounce-toggle">
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="screen">
+      <p id="textScreen">|</p>
+    </div>
+    <div class="keyboard">
+      <div class="numeric-pad">
+        <button class="btn-pad" onclick="handleClick(this)">7</button>
+        <button class="btn-pad" onclick="handleClick(this)">8</button>
+        <button class="btn-pad" onclick="handleClick(this)">9</button>
+        <button class="no-numeric btn-pad" onclick="delClick(this)" id="del">DEL</button>
+        <button class="btn-pad" onclick="handleClick(this)">4</button>
+        <button class="btn-pad" onclick="handleClick(this)">5</button>
+        <button class="btn-pad" onclick="handleClick(this)">6</button>
+        <button class="btn-pad" id="plus" onclick="operation(this)">+</button>
+        <button class="btn-pad" onclick="handleClick(this)">1</button>
+        <button class="btn-pad" onclick="handleClick(this)">2</button>
+        <button class="btn-pad" onclick="handleClick(this)">3</button>
+        <button class="btn-pad" id="moins" onclick="operation(this)">-</button>
+        <button class="btn-pad" id="point" onclick="handleClick(this)">.</button>
+        <button class="btn-pad" onclick="handleClick(this)">0</button>
+        <button class="btn-pad" id="slash" onclick="operation(this)">/</button>
+        <button class="btn-pad" id="fois" onclick="operation(this)">X</button>
+      </div>
+      <div class="both-no-numeric">
+        <button class="both no-numeric" id="reset" onclick="reset()">RESET</button>
+        <button class="both equal" id="egal" onclick="result()">=</button>
+      </div>
+    </div>
+  </div>
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>.
+    Coded by <a href="#">Emmanuel Kouadio</a>.
+  </div>
+  <script src="js/script.js"> </script>
+</body>
+
+</html>
